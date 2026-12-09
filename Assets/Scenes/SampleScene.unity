@@ -449,6 +449,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3541957185284744833, guid: 9a9285d1d92ef184aa0b428806e9fd10, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3591331131135109405}
+    - targetCorrespondingSourceObject: {fileID: 3541957185284744833, guid: 9a9285d1d92ef184aa0b428806e9fd10, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3591331131135109406}
   m_SourcePrefab: {fileID: 100100000, guid: 9a9285d1d92ef184aa0b428806e9fd10, type: 3}
 --- !u!114 &3591331131135109404
 MonoBehaviour:
@@ -486,6 +489,21 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0.5, z: 0}
+--- !u!114 &3591331131135109406
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1573274730}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01a80f3bea1ed0e4c862b055fd06809d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnObstecle
+  maxTimer: 60
+  tickSpeed: 1
+  activeTimer: 0
 --- !u!1001 &4991257595751410127
 PrefabInstance:
   m_ObjectHideFlags: 0
