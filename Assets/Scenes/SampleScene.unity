@@ -166,8 +166,8 @@ MonoBehaviour:
   maxTimer: 5
   tickSpeed: 1
   activeTimer: 2.44
-  spawnPos: {x: 0, y: 0.5, z: 5}
-  speed: 1
+  spawnPos: {x: 0, y: 0.5, z: 25}
+  speed: 4
   easyChans: 10
   easyObstecles:
   - {fileID: 1187982927}
