@@ -165,17 +165,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SpawnObstecle
   maxTimer: 5
   tickSpeed: 1
-  activeTimer: 0
+  activeTimer: 2.44
   spawnPos: {x: 0, y: 0.5, z: 5}
   speed: 1
   easyChans: 10
   easyObstecles:
-  - {fileID: 3398622412960577749, guid: 9c6028006c69f01449fc68624c175b2e, type: 3}
+  - {fileID: 1187982927}
   mediumChans: 0
   mediumObstecles: []
-  hardChans: 5
-  hardObstecles:
-  - {fileID: 3005919749511484949, guid: 6ef8f91d898302c439461744eec82e83, type: 3}
+  hardChans: 0
+  hardObstecles: []
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0
@@ -303,6 +302,16 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
+--- !u!1 &1046729348 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3541957185284744833, guid: 9a9285d1d92ef184aa0b428806e9fd10, type: 3}
+  m_PrefabInstance: {fileID: 3591331131135109402}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1187982927 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3398622412960577749, guid: 9c6028006c69f01449fc68624c175b2e, type: 3}
+  m_PrefabInstance: {fileID: 719394558708991136}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1269961902 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6581678121889781377, guid: 7b05183402286e642b055219166a0aaa, type: 3}
@@ -369,17 +378,21 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1184570596702388099, guid: 9c6028006c69f01449fc68624c175b2e, type: 3}
+      propertyPath: m_UseGravity
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2698268074726325070, guid: 9c6028006c69f01449fc68624c175b2e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 36.33374
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2698268074726325070, guid: 9c6028006c69f01449fc68624c175b2e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0
+      value: -2
       objectReference: {fileID: 0}
     - target: {fileID: 2698268074726325070, guid: 9c6028006c69f01449fc68624c175b2e, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 85.62051
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2698268074726325070, guid: 9c6028006c69f01449fc68624c175b2e, type: 3}
       propertyPath: m_LocalRotation.w
@@ -413,6 +426,22 @@ PrefabInstance:
       propertyPath: m_Name
       value: obstecle_box
       objectReference: {fileID: 0}
+    - target: {fileID: 3398622412960577749, guid: 9c6028006c69f01449fc68624c175b2e, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6347883712145195511, guid: 9c6028006c69f01449fc68624c175b2e, type: 3}
+      propertyPath: mngr
+      value: 
+      objectReference: {fileID: 250577003}
+    - target: {fileID: 6347883712145195511, guid: 9c6028006c69f01449fc68624c175b2e, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 1046729348}
+    - target: {fileID: 6347883712145195511, guid: 9c6028006c69f01449fc68624c175b2e, type: 3}
+      propertyPath: Hit.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 250577003}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
