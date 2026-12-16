@@ -2,6 +2,8 @@ using System.Collections.Generic;
 using System.Linq;
 using Unity.Mathematics;
 using UnityEngine;
+using UnityEngine.Assertions.Must;
+using UnityEngine.SceneManagement;
 using Random = UnityEngine.Random;
 public class SpawnObstecle : MonoBehaviour
 {
@@ -73,7 +75,7 @@ public class SpawnObstecle : MonoBehaviour
         if (!HasObstacles(hardObstecles)) hardChans = 0f;
 
         ValidateList(easyObstecles, nameof(easyObstecles));
-        ValidateList(mediumObstecles, nameof(easyObstecles));
+        ValidateList(mediumObstecles, nameof(mediumObstecles));
         ValidateList(hardObstecles, nameof(hardObstecles));
 
         float total = easyChans + mediumChans + hardChans;
@@ -92,7 +94,7 @@ public class SpawnObstecle : MonoBehaviour
         float rndVal = Random.Range(0f, total);
 
         if (rndVal < easyChans) return easyObstecles;
-        if (rndVal < easyChans + hardChans) return mediumObstecles;
+        if (rndVal < easyChans + mediumChans) return mediumObstecles;
         return hardObstecles;
     }
     private void spawnObsticle(List<GameObject> choosenList)
@@ -104,7 +106,9 @@ public class SpawnObstecle : MonoBehaviour
         }
 
         GameObject prefab = choosenList[Random.Range(0, choosenList.Count)];
-        Instantiate(prefab, spawnPos, Quaternion.identity);
+        GameObject newObsicle = Instantiate(prefab, spawnPos, Quaternion.identity);
+
+        newObsicle.SetActive(true);
     }
     #endregion
 
@@ -118,6 +122,12 @@ public class SpawnObstecle : MonoBehaviour
             spawnObsticle(pickList());
             activeTimer = maxTimer;
         }
+    }
+
+    public void PlayerHit()
+    {
+        Debug.Log("GAME OVER");
+        SceneManager.LoadScene(0);
     }
     #endregion
 }
