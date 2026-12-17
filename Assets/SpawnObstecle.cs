@@ -1,10 +1,11 @@
+using Random = UnityEngine.Random;
 using System.Collections.Generic;
 using System.Linq;
 using Unity.Mathematics;
-using UnityEngine;
 using UnityEngine.Assertions.Must;
 using UnityEngine.SceneManagement;
-using Random = UnityEngine.Random;
+using UnityEngine;
+
 public class SpawnObstecle : MonoBehaviour
 {
     [Header("Timeing")]

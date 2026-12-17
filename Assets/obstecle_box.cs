@@ -12,18 +12,11 @@ public class obstecle_box : MonoBehaviour
     [SerializeField] private Rigidbody rb;
     [SerializeField] private GameObject player;
     [SerializeField] private float destroyOffset = 0f;
-    public bool isOnDebug;
+    private bool isOnDebug; // TODO: Delete this. (obseleat)
     public UnityEvent Hit;
     private float speed 
     {
         get => mngr.Speed;
-    }
-
-    private void OnEnable()
-    {
-        //TODO: random ize start postion
-
-        //TODO: enable rb, box colider & mesh rednderer (AND disbale them as standard in prefab)
     }
 
     private void Move()
@@ -48,6 +41,7 @@ public class obstecle_box : MonoBehaviour
     }
     private void OnTriggerEnter(Collider other)
     {
+        
         // Hit.Invoke();
     }
 }
